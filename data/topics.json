@@ -1,0 +1,14 @@
+[
+  {"category":"Mathematics","seed":"A useful percentage shortcut for school students","level":"Classes 6-10"},
+  {"category":"English Grammar","seed":"A common subject-verb agreement mistake","level":"Classes 6-12"},
+  {"category":"Indian History","seed":"A clearly established fact from ancient or modern Indian history","level":"Classes 6-12"},
+  {"category":"Geography","seed":"A fundamental concept about Indian physical geography","level":"Classes 6-12"},
+  {"category":"Political Science","seed":"A core concept about the Indian Constitution or democracy","level":"Classes 9-12"},
+  {"category":"Economics","seed":"A simple explanation of a basic economics concept","level":"Classes 9-12"},
+  {"category":"Accountancy","seed":"A beginner-friendly accounting principle or journal-entry concept","level":"Classes 11-12"},
+  {"category":"Business Studies","seed":"A basic principle of business management","level":"Classes 11-12"},
+  {"category":"Science","seed":"A well-established school-level physics, chemistry or biology concept","level":"Classes 6-10"},
+  {"category":"Study Skills","seed":"A practical evidence-aligned study technique for school students","level":"Classes 6-12"},
+  {"category":"Vocabulary","seed":"Five useful English words with simple meanings and example usage","level":"Classes 6-12"},
+  {"category":"Exam Preparation","seed":"A practical revision or answer-writing technique","level":"Classes 9-12"}
+]
